@@ -1,0 +1,80 @@
+    1  fdisk -l
+    2  sudo fdisk -l
+    3  sudo fdisk /dev/sdd
+    4  free
+    5  free -h
+    6  sudo mkswap /dev/sdd1
+    7  swapon -s
+    8  free
+    9  sudo swapon /dev/sdd1
+   10  swapon -s
+   11  free
+   12  fdisk -l
+   13  sudo fdisk -l
+   14  sudo fdisk /dev/sdc
+   15  sudo fdisk -l
+   16  sudo fdisk /dev/sdc
+   17  sudo fdisk -l
+   18  sudo wipefs -a
+   19  sudo wipefs -a /dev/sdd2
+   20  sudo wipefs -a /dev/sdd3
+   21  sudo wipefs -a /dev/sdd5
+   22  sudo wipefs -a /dev/sdd6
+   23  sudo wipefs -a /dev/sdc1
+   24  sudo wipefs -a /dev/sdc2
+   25  sudo pvcreate /dev/sdd2
+   26  sudo pvcreate /dev/sdd3
+   27  sudo pvcreate /dev/sdd5
+   28  sudo pvcreate /dev/sdd6
+   29  sudo pvcreate /dev/sdc1
+   30  sudo pvcreate /dev/sdc2
+   31  sudo pvs
+   32  exit
+   33  ls -l
+   34  cat carpeta_compartida/
+   35  cd carpeta_compartida/
+   36  ls -l
+   37  cat Readme.md 
+   38  fdisk
+   39  fdisk -l
+   40  sudo fdisk -l
+   41  fdisk -l
+   42  sudo fdisk -l
+   43  fdisk /dev/sdc
+   44  sudo fdisk /dev/sdc
+   45  sudo fdisk -l
+   46  free
+   47  free -h
+   48  sudo mkswap /dev/sdd1
+   49  sudo swapon /dev/sdd1
+   50  free -h
+   51  swapon -s
+   52  cat /proc/swaps
+   53  sudo fdisk /dev/sdc
+   54  sudo fdisk -l
+   55  sudo wipefs -a /dev/sdc1
+   56  cd ..
+   57  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   58  sudo pvs
+   59  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   60  sudo vgs
+   61  sudo pvs
+   62  sudo vscreate vg_web /dev/sdc2
+   63  sudo vgcreate vg_web /dev/sdc2
+   64  sudo pvs
+   65  sudo lvcreate -L 1G vg_web -n lv_web1
+   66  sudo lvcreate -L 512M vg_web -n lv_web2
+   67  sudo lvcreate -L 512M vg_web -n lv_web3
+   68  sudo lvs
+   69  sudo pvs
+   70  sudo fdisk -l
+   71  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   72  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   73  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   74  git clone https://github.com/IvanDGodoy/TP2_AySO_Godoy_Ivan.git
+   75  ls -l
+   76  cd TP2_AySO_Godoy_Ivan/
+   77  sudo pvs > pvs.txt
+   78  sudo vgs > vgs.txt
+   79  sudo lvs > lvs.txt 
+   80  history > historial_lvm.txt
